@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f7f6f2;
+  --bg-card: #ffffff;
+  --text-primary: #1c1917;
+  --text-secondary: #57534e;
+  --brand: #14532d;
+  --brand-hover: #166534;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+input[type="range"] {
+  accent-color: var(--brand);
+}
